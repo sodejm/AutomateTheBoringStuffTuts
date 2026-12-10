@@ -44,6 +44,10 @@
         },
         {
           "name": "source:stdlib-import",
+          "value": "tempfile"
+        },
+        {
+          "name": "source:stdlib-import",
           "value": "unittest"
         }
       ]
