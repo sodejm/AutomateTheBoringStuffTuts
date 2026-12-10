@@ -1,0 +1,52 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "AutomateTheBoringStuffTuts"
+    }
+  },
+  "components": [
+    {
+      "type": "framework",
+      "name": "Python",
+      "description": "Python runtime and standard library; version is not specified by this repository.",
+      "properties": [
+        {
+          "name": "source:stdlib-import",
+          "value": "ast"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "importlib"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "json"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "pathlib"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "random"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "subprocess"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "sys"
+        },
+        {
+          "name": "source:stdlib-import",
+          "value": "unittest"
+        }
+      ]
+    }
+  ]
+}
